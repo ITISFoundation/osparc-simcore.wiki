@@ -46,3 +46,4 @@ Scenario 1:
     - Workbench tells Jupyter notebook where to get the data
     - Workbench provides a widget that points to jupyter notebook (IP:port)
     - User interacts with notebook in notebook widget
+
