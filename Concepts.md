@@ -27,22 +27,22 @@ Scenario 1:
 1. User logs in
 2. Workbench opens
 3. User creates modeler node (producer node)
-  a. Modeler node connects to Modeler service (IP:port)
-  b. Workbench provides a widget that points to modeler service (IP:port)
-  c. User loads a model/modify the model until happy in modeler widget
+    - Modeler node connects to Modeler service (IP:port)
+    - Workbench provides a widget that points to modeler service (IP:port)
+    - User loads a model/modify the model until happy in modeler widget
 4. User creates computation node
-  a. User creates computation pipeline…
-  b. …
+    - User creates computation pipeline…
+    - …
 5. User links computation node to modeler node
-  a. Workbench tells modeler node to pass its data (GLTF scene) to the computation node (IP:port, common RestAPI for all nodes?) (either directly or through DAT-CORE, other…)
-6. User starts computation node
-    a. Workbench tells modeler node to transmit its data to computation node or to DAT-CORE (RestAPI?)
-    b. Workbench tells computation node where to find the input data
-    c. Workbench starts computation node
-    d. Computation node finishes computing and saves its data to DAT-CORE
+    - Workbench tells modeler node to pass its data (GLTF scene) to the computation node (IP:port, common RestAPI for all nodes?) (either directly or through DAT-CORE, other…)
+6. User starts computation node:
+    - Workbench tells modeler node to transmit its data to computation node or to DAT-CORE (RestAPI?)
+    - Workbench tells computation node where to find the input data
+    - Workbench starts computation node
+    - Computation node finishes computing and saves its data to DAT-CORE
 7. User creates Jupyter notebook node (analysis node)
-  a. Jupyter notebook node connects to Jupyter notebook service (IP:port)
+    - Jupyter notebook node connects to Jupyter notebook service (IP:port)
 8. User links Jupyter notebook node to computation node output
-  a. Workbench tells Jupyter notebook where to get the data
-  b. Workbench provides a widget that points to jupyter notebook (IP:port)
-  c. User interacts with notebook in notebook widget
+    - Workbench tells Jupyter notebook where to get the data
+    - Workbench provides a widget that points to jupyter notebook (IP:port)
+    - User interacts with notebook in notebook widget
